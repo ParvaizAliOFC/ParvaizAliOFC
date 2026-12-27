@@ -1,10 +1,14 @@
 <div align="center">
 
+<img src="https://capsule-render.vercel.app/api?type=rect&color=0:0d0000,25:ff1a1a,50:ffffff,75:ff1a1a,100:0d0000&height=8&animation=twinkling" width="100%" alt="" />
+
 <img src="https://github.com/user-attachments/assets/155bb01a-af7c-4d7c-b2ec-91e1faedcc9a" width="100%" alt="Deploy, made simple." />
+
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:ff1a1a,50:8b0000,100:0d0000&height=70&section=header&animation=twinkling" width="100%" alt="" />
 
 ## Deploy, made simple.
 
-<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=700&size=23&duration=2400&pause=900&color=FF1A1A&center=true&vCenter=true&width=680&lines=Deploy+in+seconds.;Secure.+Simple.+Trusted.;Support+on+WhatsApp." alt="Deploy in seconds. Secure, simple, trusted." />
+<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=800&size=24&duration=2200&pause=800&color=FF1A1A&center=true&vCenter=true&width=720&lines=%F0%9F%94%A5+Deploy+in+seconds.+%F0%9F%94%A5;Secure.+Simple.+Trusted.;Support+on+WhatsApp." alt="Deploy in seconds. Secure, simple, trusted." />
 
 <br />
 
@@ -63,8 +67,8 @@ Message me on WhatsApp — I will help you sort it out.
 
 <sub>Secure deployment. Honest support. 🔴</sub>
 
+<br /><br />
+
+<img src="https://capsule-render.vercel.app/api?type=rect&color=0:0d0000,50:ff1a1a,100:0d0000&height=5&animation=twinkling" width="100%" alt="" />
+
 </div>
-
-<br />
-
-<img src="https://github.com/user-attachments/assets/155bb01a-af7c-4d7c-b2ec-91e1faedcc9a" width="100%" alt="Deploy, made simple." />
