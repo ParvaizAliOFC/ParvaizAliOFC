@@ -1,6 +1,10 @@
 <div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0d0000,50:8b0000,100:ff1a1a&height=210&section=header&text=PARVAIZ%20ALI&fontSize=54&fontColor=ffffff&fontAlignY=40&desc=Deploy%2C%20made%20simple.&descAlignY=62&descSize=20&animation=twinkling" width="100%" alt="Parvaiz Ali" />
+<img src="https://capsule-render.vercel.app/api?type=rect&color=0:0d0000,50:ff1a1a,100:0d0000&height=5&animation=twinkling" width="100%" alt="" />
+
+<br />
+
+## Deploy, made simple.
 
 <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=700&size=23&duration=2400&pause=900&color=FF1A1A&center=true&vCenter=true&width=680&lines=Deploy+in+seconds.;Secure.+Simple.+Trusted.;Support+on+WhatsApp." alt="Deploy in seconds. Secure, simple, trusted." />
 
@@ -61,6 +65,8 @@ Message me on WhatsApp — I will help you sort it out.
 
 <sub>Secure deployment. Honest support. 🔴</sub>
 
-</div>
+<br /><br />
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:ff1a1a,50:8b0000,100:0d0000&height=110&section=footer&animation=twinkling" width="100%" alt="" />
+<img src="https://capsule-render.vercel.app/api?type=rect&color=0:0d0000,50:ff1a1a,100:0d0000&height=5&animation=twinkling" width="100%" alt="" />
+
+</div>
