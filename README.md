@@ -1,8 +1,6 @@
 <div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=rect&color=0:0d0000,50:ff1a1a,100:0d0000&height=5&animation=twinkling" width="100%" alt="" />
-
-<br />
+<img src="https://github.com/user-attachments/assets/155bb01a-af7c-4d7c-b2ec-91e1faedcc9a" width="100%" alt="Deploy, made simple." />
 
 ## Deploy, made simple.
 
@@ -65,8 +63,8 @@ Message me on WhatsApp — I will help you sort it out.
 
 <sub>Secure deployment. Honest support. 🔴</sub>
 
-<br /><br />
-
-<img src="https://capsule-render.vercel.app/api?type=rect&color=0:0d0000,50:ff1a1a,100:0d0000&height=5&animation=twinkling" width="100%" alt="" />
-
 </div>
+
+<br />
+
+<img src="https://github.com/user-attachments/assets/155bb01a-af7c-4d7c-b2ec-91e1faedcc9a" width="100%" alt="Deploy, made simple." />
